@@ -9,7 +9,7 @@ Have a look at these chapters:
 
 * [Configuration file](https://github.com/technik-gegg/SMuFF-1.1/wiki/Configuration-file-(SMuFF.cfg))
 
-* [Interfacing the Duet3D boards](https://github.com/technik-gegg/SMuFF/wiki-1.1/Interfacing-the-Duet3D-boards-(WiFi,-Ethernet,-Maestro))
+* [Interfacing the Duet3D boards](https://github.com/technik-gegg/SMuFF-1.1/wiki/Interfacing-the-Duet3D-boards-(WiFi,-Ethernet,-Maestro))
 
 * [Interfacing Marlin 3D printers](https://github.com/technik-gegg/SMuFF-1.1/wiki/Interfacing-Marlin-3D-printers) 
 
