@@ -1,1 +1,16 @@
-Welcome to the SMuFF-1.1 wiki!
+# Welcome to the SMuFF wiki!
+This wiki is related to the SMuFF project as shown on Thingiverse: https://www.thingiverse.com/thing:3431438.
+
+In this wiki I will collect some useful information about the SMuFF project. 
+
+Have a look at these chapters:
+
+* [Wiring the i3 mini board](https://github.com/technik-gegg/SMuFF-1.1/wiki/Wiring-the-i3-mini-board)
+
+* [Configuration file](https://github.com/technik-gegg/SMuFF-1.1/wiki/Configuration-file-(SMuFF.cfg))
+
+* [Interfacing the Duet3D boards](https://github.com/technik-gegg/SMuFF/wiki-1.1/Interfacing-the-Duet3D-boards-(WiFi,-Ethernet,-Maestro))
+
+* [Interfacing Marlin 3D printers](https://github.com/technik-gegg/SMuFF-1.1/wiki/Interfacing-Marlin-3D-printers) 
+
+* [GCodes supported](https://github.com/technik-gegg/SMuFF-1.1/wiki/GCodes-supported)
