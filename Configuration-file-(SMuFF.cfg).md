@@ -12,6 +12,7 @@ The configuration file has a standard JSON file format and needs to be copied on
    "FanSpeed": 		50,
    "DelayBetweenPulses": false,
    "PowerSaveTimeout": 	30,
+   "DuetDirect":        true,  
 
    "Selector": {
 	"Offset": 0.5,
