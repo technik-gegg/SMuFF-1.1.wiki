@@ -18,3 +18,9 @@ Be aware that the signal level for RX/TX is 3.3V! You might have to use a level-
 
 The communication between your 3D printer / PC and the SMuFF runs either over USB (Serial 1) or Serial 2. Baudrates can be easily configured in the configuration file. Usually no 3D printer I know of provides a USB Host connector, so the Serial 1 connection is more or less used to connect your PC for testing purposes.
 
+## Servo connector
+If you intend utilizing a servo as the filament wiper as [shown here](https://youtu.be/AAzoDCfyl60), you have to wire the servo as follows:
+ - take the +5V from the ISP connector to power the servo (Red wire on the servo)
+ - on the plug named (Servo) in the picture above, connect the rightmost pin to the signal (PWM) pin (Orange wire on the servo) and the pin to the left to GND (Brown wire on the servo)
+
+To test the connection, simply send a G12 command to the SMuFF controller.
