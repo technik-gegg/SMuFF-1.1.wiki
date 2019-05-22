@@ -3,7 +3,7 @@
 Please don't wire this board up if you're not familiar with handling electronic devices! Instead, get a pro to do it for you. Otherwise you may end up doing harm to the mainboard or even yourself! I am not responsible for any damage or loss you may cause.** 
 
 This image shows you the i3 mini board layout with the connectors you need to wire it up to the SMuFF.
-![Wiring](https://github.com/technik-gegg/SMuFF/blob/master/Wiring.png)
+![Wiring](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Wiring.png)
 
 The Stepper motors connect to the X- Y- and Z- sockets accordingly, whereas X is the stepper motor of the **Selector**, Y is the stepper motor of the **Revolver** and Z is the stepper motor of the **Feeder**.
 Before you connect your motors, make sure you have set up the Vref correctly by using the according Potentiometers right to the stepper driver.
