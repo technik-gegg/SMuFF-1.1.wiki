@@ -12,7 +12,7 @@ The configuration file has a standard JSON file format and needs to be copied on
    "FanSpeed": 		50,
    "DelayBetweenPulses": false,
    "PowerSaveTimeout": 	30,
-   "DuetDirect":        true,  
+   "Duet3DDirect":      true,  
 
    "Selector": {
 	"Offset": 0.5,
@@ -59,7 +59,8 @@ The field names (parameters) should mostly be self-explanatory.
 
 One thing though: Speeds and acceleration values are not in mm/s or mm/min. They're just plain numbers you may have to figure out yourself or - highly recommended - you go with the defaults.
 Another thing: You may need to change the direction of your stepper drivers, depending of the cables you have. To do so, simply change the **InvertDir** values in the according section (Selector, Revolver, Feeder). Same goes for the endstops, whereas the value seen here describes the trigger level (HIGH = 1, LOW = 0).
-The "DuetDirect" setting must be set to **true**, if the Duet3D is driving the Feeder stepper (which is highly recommended).
+
+The "Duet3DDirect" setting must be set to **true**, if the Duet3D is driving the Feeder stepper (which is highly recommended).
 
 ### Selector section
 The **Offset** value is the distance in millimeter, the Selector needs to travel from the homing position to Tool 0. Usually you don't need to alter this and the **Spacing** value, since those values are given by the width of the SMuFF printed parts (it matters only if you modify the printed parts for some reason). The **StepsPerMillimeter** is supposed be a fixed value either, unless your lead screw has a different thread pitch. In this case, you need to measure the distance with your calipers and key in the according value.
