@@ -90,4 +90,19 @@ So, in order to use wiping, simply send at least a **G12 R10** command.
 The SMuFF GCode parser also eliminates all spaces while parsing. If you want for example to send a User Message (M117), you have to replace all spaces with an underscore character (_). Those will be then converted to spaces.
 Hence, you don't necessarily have to put spaces into your commands - means "T0 S1" will result in the same behavior as "T0S1".
 
+## Prusa MMU2 emulation mode
+In this mode, the GCode interpreter will in addition recognize the following commands:
+ - S	Init command (S0-S3)
+ - P	Get FINDA status
+ - C	Push filament into extruder
+ - L	Load filament
+ - U	Unload filament
+ - E	Eject filament
+ - K	Cut filament (does nothing)
+ - X	Reset
+ - F	Set filament type (does nothing)
+ - R	Recover from Eject (does nothing)
+ - W	Wait for user to press button
+
+"does nothing" in the description above means: There's no function executed but SMuFF will respond witk "ok".
 
