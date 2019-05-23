@@ -82,7 +82,7 @@ The **StepsPerRevolution** setting needs to be calculated as follows:
 A standard stepper motor needs 200 steps for one revolution (1.8° per fullstep) and since the i3 mini controller stepper drivers are hard wired to use 16 microsteps, we need to multiply it by 16. The last parameter describes the gear ratio, which usually is 3:1 for the Bondtech gears. Hence, we will get a value of **9600** steps per revolution. If you're using 0.9° steppers, the according value will be **19200** (400 * 16 * 3). 
 
 The **Offset** value depends on the position of your endstop flag for the Revolver and describes the steps needed to reach the position for "Tool 0" from the home position. 
-The easiest way to figure out this value is to use the **Offsets** function within the **Tools** menu. Simply turn the encoder knob until the first bearing of Revolver wheel 0 reaches its final position and use the value written on the display.
+The easiest way to figure out this value is to use the **Offsets** function within the **Tools** menu. Simply turn the encoder knob until the bearing of **Revolver wheel 0** reaches its final position and use the value written on the display.
 
 ### Feeder section
 The **ExternalControl** has to be set to **true** if the Feeder is controlled by your 3D printer (i.e. plugging the E stepper motor cable of your 3D printer directly into the Feeder stepper motor socket). In this case, SMuFF handles the Revolver and the Selector only. in this case, all other parameters within this section will not be taken into account.
