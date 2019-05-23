@@ -2,7 +2,7 @@
 To control the SMuFF from within your PC or 3D printer, you can use standard GCodes. The SMuFF can handle a subset of the GCodes which usually drive a 3D printer.
 As soon a you connect your PC to the USB port of the i3 mini controller and fire up a terminal program (i.e. the Serial Monitor from the Arduino IDE) you'll get a "**start**" response as a signal the SMuFF is ready to process your commands.
 
-Selecting tools happens by using the **Tx** GCode category:
+Selecting tools happens by using the **Tx** GCode category (whereas counting starts at 0):
 ```
 T2
 ```
@@ -52,7 +52,7 @@ will respond with:
 G0	-	Move
 G1	-	Move
 G4	-	Dwell
-G12	-	Cut filament
+G12	-	Wipe filament
 G28	-	Home
 G90	-	Absolute positioning
 G91	-	Relative positioning
@@ -66,15 +66,26 @@ All the GCode commands function according to the standard. Have a look at the Re
 Though, some of the GCodes differ slightly from the standard and have been adopted for the SMuFF for convenience reasons. These are:
 ```
 G0
+G12
 M119
 M2000
 M2001
 ```
 **G0** for example moves the axis given to the according tool position, i.e. **G0 Y3** lets the Revolver move into position for tool 3. Only X and Y axes can be addressed by *G0*.
 
+**G12** is being used to control a wiper servo. The hardware wiring is described in the [Wiring Page](https://github.com/technik-gegg/SMuFF-1.1/wiki/Wiring-the-i3-mini-board) of this Wiki.
+This GCode accepts a list of parameters which are:
+ - S*n*	the speed in ms for moving the servo back and forth (default: *n=* 200)
+ - I*n*	the minimum position in degrees of the servo while wiping (default: *n=* 20)
+ - J*n*	the maximum position in degrees of the servo while wiping (default: *n=* 45)
+ - P*n*	the resting position in degrees of the servo (default: *n=* 100)
+ - R*n*	the number of repeats or movements between min. and max. position (default: *n=* 0)
+
+So, in order to use wiping, simply send at least a **G12 R10** command.
+
 **M119** does not only report the endstop status, it can also be utilized to set the status of the Feeder endstop (Z) internally, which is needed in case you have set the **ExternalControl** parameter to true in the configuration file.
 
-**M2000** and M2001 are additional GCodes for the SMuFF which can't be found in the standard GCode. They will convert text into a decimal string or vice versa. This feature is used on the Duet3D controller board for the communication with I2C/TWI devices, which I will cover in a separate section. 
+**M2000** and **M2001** are additional GCodes for the SMuFF which can't be found in the standard GCode. They will convert text into a decimal string or vice versa. This feature is used on the Duet3D controller board for the communication with I2C/TWI devices, which I will cover in a separate section. 
 
 The SMuFF GCode parser also eliminates all spaces while parsing. If you want for example to send a User Message (M117), you have to replace all spaces with an underscore character (_). Those will be then converted to spaces.
 Hence, you don't necessarily have to put spaces into your commands - means "T0 S1" will result in the same behavior as "T0S1".
