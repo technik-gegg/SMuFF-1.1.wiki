@@ -26,7 +26,7 @@ At the time of writing this instruction, the Duet3D firmware version is **2.02**
 
 In order to use the scripts described in the following section, you have to modify your **config.g** beforehand.
 
-Firstly, you have to define an additional axis (**U**), which gets the same stepper motor assigned as your extruder (**E**) i.e.:
+Firstly, you have to define an additional axis (**U**), which gets the same stepper motor assigned as your extruder (**E**).
 Also, for each GCode that modifies a setting for the extruder (**E**), add the same assignment for the U-axis (i.e. M350 ... **E128** **U128**).
 
 **Please note:** The parameter **P3** in **M584** will hide the (fake) axis from the Duet3D and the UI. This is by intention. 
