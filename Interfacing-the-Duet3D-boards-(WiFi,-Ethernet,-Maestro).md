@@ -40,7 +40,7 @@ M201 X750 Y750 Z250:250 E2000 U2000         ; Set accelerations (mm/s^2)
 M906 X1200 Y1400 Z1400:1400 E1200 U1200 I50 ; Set motor currents (mA) and motor idle factor in per cent
 ~~~
 
-Just in case you're wondering: Adding a fake axis is (yet) the only way to make an extruder "extrude until endstop is hit". Hence you have to assign the same stepper motor number.
+Just in case you're wondering: Adding a fake axis is (yet) the only way to make an extruder "**extrude until endstop is hit**". Hence you have to assign the same stepper motor number.
 
 Secondly, add the endstop configuration for the fake axis:
 ~~~
