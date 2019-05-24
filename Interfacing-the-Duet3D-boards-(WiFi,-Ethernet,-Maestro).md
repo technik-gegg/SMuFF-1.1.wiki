@@ -54,20 +54,20 @@ G10 P0 X0 Y0 Z0.0                           ; Set tool 0 axis offsets
 G10 P0 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
 
 M563 P1 D0 H1 S"SMuFF-1"                    ; Define tool 1
-G10 P0 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
-G10 P0 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
+G10 P1 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
+G10 P1 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
 
 M563 P2 D0 H1 S"SMuFF-2"                    ; Define tool 2
-G10 P0 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
-G10 P0 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
+G10 P2 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
+G10 P2 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
 
 M563 P3 D0 H1 S"SMuFF-3"                    ; Define tool 3
-G10 P0 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
-G10 P0 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
+G10 P3 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
+G10 P3 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
 
 M563 P4 D0 H1 S"SMuFF-4"                    ; Define tool 4
-G10 P0 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
-G10 P0 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
+G10 P4 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
+G10 P4 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
 ~~~
 In the example above the tools are named "SMuFF-x" but you can name them whatever you like.
 
