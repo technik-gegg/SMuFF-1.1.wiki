@@ -14,3 +14,5 @@ Have a look at these chapters:
 * [Interfacing Marlin 3D printers](https://github.com/technik-gegg/SMuFF-1.1/wiki/Interfacing-Marlin-3D-printers) 
 
 * [GCodes supported](https://github.com/technik-gegg/SMuFF-1.1/wiki/GCodes-supported)
+
+* [User Interface](https://github.com/technik-gegg/SMuFF-1.1/wiki/User-Interface)
