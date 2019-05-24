@@ -75,11 +75,11 @@ M2001
 
 **G12** is being used to control a wiper servo. The hardware wiring is described in the [Wiring Page](https://github.com/technik-gegg/SMuFF-1.1/wiki/Wiring-the-i3-mini-board) of this Wiki.
 This GCode accepts a list of parameters which are:
- - S*n*	the speed in ms for moving the servo back and forth (default: *n=* 200)
- - I*n*	the minimum position in degrees of the servo while wiping (default: *n=* 20)
- - J*n*	the maximum position in degrees of the servo while wiping (default: *n=* 45)
- - P*n*	the resting position in degrees of the servo (default: *n=* 100)
- - R*n*	the number of repeats or movements between min. and max. position (default: *n=* 0)
+ - S*n*	the speed in ms for moving the servo back and forth (default: *n =* 200)
+ - I*n*	the minimum position in degrees of the servo while wiping (default: *n =* 20)
+ - J*n*	the maximum position in degrees of the servo while wiping (default: *n =* 45)
+ - P*n*	the resting position in degrees of the servo (default: *n =* 100)
+ - R*n*	the number of repeats or movements between min. and max. position (default: *n =* 0)
 
 So, in order to use wiping, simply send at least a **G12 R10** command.
 
@@ -87,22 +87,24 @@ So, in order to use wiping, simply send at least a **G12 R10** command.
 
 **M2000** and **M2001** are additional GCodes for the SMuFF which can't be found in the standard GCode. They will convert text into a decimal string or vice versa. This feature is used on the Duet3D controller board for the communication with I2C/TWI devices, which I will cover in a separate section. 
 
-The SMuFF GCode parser also eliminates all spaces while parsing. If you want for example to send a User Message (M117), you have to replace all spaces with an underscore character (_). Those will be then converted to spaces.
-Hence, you don't necessarily have to put spaces into your commands - means "T0 S1" will result in the same behavior as "T0S1".
+The SMuFF GCode parser also eliminates all spaces while parsing. If you, for example, want to send a User Message (M117), you have to replace all spaces with an underscore character (_). Those will be then converted back to spaces by the SMuFF.
+Hence, you don't necessarily have to put spaces into your commands - means "**T0 S1**" will result in the same behavior as "**T0S1**".
 
 ## Prusa MMU2 emulation mode
 In this mode, the GCode interpreter will in addition recognize the following commands:
  - **S**	Init command (S0-S3)
- - **P**	Get FINDA status
- - **C**	Push filament into extruder
- - **L**	Load filament
- - **U**	Unload filament
- - **E**	Eject filament
- - **K**	Cut filament (does nothing)
- - **X**	Reset
- - **F**	Set filament type (does nothing)
- - **R**	Recover from Eject (does nothing)
- - **W**	Wait for user to press button
+ - **P**	Get FINDA status (P0)
+ - **C**	Push filament into extruder (C0)
+ - **L**	Load filament (Lx)
+ - **U**	Unload filament (U0)
+ - **E**	Eject filament (Ex)
+ - **K**	Cut filament (no function) (Kx)
+ - **X**	Reset (X0)
+ - **F**	Set filament type (no function) (F0)
+ - **R**	Recover from Eject (no function) (R0)
+ - **W**	Wait for user to press button (W0)
 
-"does nothing" in the description above means: There's no function executed but SMuFF will respond witk "ok".
+The "no function" in the description above means: There's no function executed but the SMuFF will respond with "ok".
+
+The commands shown here, are taken from the [Prusa MMU-Control](https://github.com/prusa3d/MM-control-01/blob/master/MM-control-01/main.cpp) source code, function **process_commands**.
 
