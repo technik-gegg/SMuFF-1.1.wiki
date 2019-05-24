@@ -1,7 +1,7 @@
 ## Interfacing the Duet3D boards (WiFi, Ethernet, Maestro)
 
-The Duet3D are powerful and versatile controller boards for 3D printers. They feature a lot of functions out-of-the-box.
-One unique feature is, that you can program these using GCode macro files located on the SD-Card. 
+The Duet3D mainboards are powerful and versatile controller boards for 3D printers. They feature a lot of functions out-of-the-box.
+One unique feature is, that you can program these boards using GCode macro files located on the SD-Card. 
 
 Though, one important thing is missing: Connectivity!
 
