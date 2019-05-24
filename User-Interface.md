@@ -1,4 +1,3 @@
-# User Interface of the SMuFF
 Here is a simple description of the UI of the SMuFF.
 
 After starting up the SMuFF, you'll get the main screen on the display:
