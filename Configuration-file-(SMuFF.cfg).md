@@ -48,11 +48,11 @@ The configuration file has a standard JSON file format and needs to be copied on
 	"EndstopTrigger": 1
    },
    "Materials": {
-      "Tool0": "PLA Green",
-      "Tool1": "PLA White",
-      "Tool2": "PLA Red",
-      "Tool3": "PLA Black",
-      "Tool4": "PLA Silver"
+      "T0": "PLA Green",
+      "T1": "PLA White",
+      "T2": "PLA Red",
+      "T3": "PLA Black",
+      "T4": "PLA Silver"
    }
 }
 ```
