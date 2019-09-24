@@ -1,0 +1,44 @@
+## Wiring the SKR board
+**DISCLAIMER:
+Please don't wire this board up if you're not familiar with handling electronic devices! Instead, get a pro to do it for you. Otherwise you may end up doing harm to the mainboard or even yourself! I am not responsible for any damage or loss you may cause.** 
+
+From version 1.5x of the SMuFF firmware on, you'll be able to utilize another controller board for the SMuFF. I've picked the [SKR mini V1.1](https://www.aliexpress.com/i/33010260342.html?spm=a2g0x.12057483.1000001.8.46d22209Nh0jPF), because it's an affordable powerful 32-Bit board with the option to use any stepper motor driver you like.
+Since it's 32-Bit, all operations run much faster than on a 8-Bit board. Especially on the stepper motor movements you'll spot the difference.
+
+This image shows you the SKR mini V1.1 board layout with the connectors you need to wire it up to the SMuFF.
+![Wiring](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Wiring_SKR.png)
+
+The Stepper motors connect to the X- Y- and E- sockets accordingly, whereas X is the stepper motor of the **Selector**, Y is the stepper motor of the **Revolver** and E is the stepper motor of the **Feeder**.
+In contrast to the Wanhao i3 mini, we're not utilizing the Z stepper motor, because the STEP and DIR pin may be used for a 2nd serial port (Serial 3).
+This board can take any stepper motor driver, so feel free to pick one of your favorite drivers. Since the firmware isn't doing any fancy stuff with those drivers, it is sufficient if they run in the A4988 mode.
+Before you connect your motors, make sure you have set up the Vref correctly by using the according Potentiometers on the stepper driver and you have set the jumpers on the board to 16 micro steps.
+
+The endstops for the Selector, the Revolver and the Feeder go to the endstop sockets X-, Y- and Z-.
+
+The Fan socket can be used to connect a PWM driven Fan to cool the drivers while operating but it's optional as long as you don't use some high power drivers which are producing a lot of heat.
+
+The Serial1 socket is used to establish a serial connection with your 3D printer (usually this socket is equipped with the touch screen display). 
+**Never attach those signal to a RS-232 / V.24 connector directly. These connectors have a signal level of +-12V and will damage the board immediately.**
+
+The communication between your 3D printer / PC and the SMuFF runs either over USB (Serial 1) or Serial 2. Baudrates can be easily configured in the configuration file. Usually no 3D printer I know of provides a USB Host connector, so the Serial 1 connection is more or less only useful to connect your PC for testing purposes.
+On this board you can't use the USB serial and Serial 1 concurrently. You have to pick either the one or the other.
+
+## Display and Encoder
+The SKR mini V1.1 board is equipped with the standard (Marlin) EXP1/EXP2 connectors, which usually are being used to connect a Display/Rotary encoder unit for input/output.  
+Unfortunately, the SPI bus on this connector goes to **SPI3** on the STM32, which makes it unusable for the U8G2 library unless the library itself gets modified to support SPI3 directly. 
+
+So, instead of messing around with libraries, I've decided to replace the display unit with an customized OLED TWI/I2C interface.
+Details about this board you'll find [here](https://github.com/technik-gegg/SMuFF-1.1/wiki/).
+To connect the display simply connect a 5x2 cable between EXP1 and the connector on the display board. If you want to able to reset the controller from the display board, you have to wire up a single cable from the micro switch to the Reset pin on EXP2 as well.
+### Default pinout of EXP1/EXP2
+![Connectors SPI](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Connectors%20for%20SPI-Display.png)
+### Pinout used for TWI Display
+![Connectors TWI](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Connectors%20for%20TWI-Display.png)
+
+
+## Servo connectors
+If you intend utilizing a servo as the filament wiper as [shown here](https://youtu.be/AAzoDCfyl60), you have to wire the servo as follows:
+ - take the +5V and GND from the X+/Y+/Z+ connector to power the servo (Red/Brown wire on the servo)
+ - on the plug named Servo 1/Servo 2 in the picture above, connect the lower pin as the signal (PWM) pin (Orange wire on the servo)
+
+To test the connection, simply send a G12 command to the SMuFF controller.
