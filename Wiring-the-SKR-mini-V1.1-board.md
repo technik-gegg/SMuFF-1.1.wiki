@@ -44,3 +44,6 @@ If you intend utilizing a servo as the filament wiper as [shown here](https://yo
  - on the plug named Servo 1/Servo 2 in the picture above, connect the lower pin as the signal (PWM) pin (Orange wire on the servo)
 
 To test the connection, simply send a G12 command to the SMuFF controller.
+
+## Housing
+You, of course, may want to have an enclosure for the new controller. Have a look at [this thing](https://www.thingiverse.com/thing:3877555) on Thingyverse. There you'll find all the pieces needed.
