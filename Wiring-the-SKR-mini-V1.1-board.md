@@ -5,6 +5,8 @@ Please don't wire this board up if you're not familiar with handling electronic 
 From version 1.5x of the SMuFF firmware on, you'll be able to utilize another controller board for the SMuFF. I've picked the [SKR mini V1.1](https://www.aliexpress.com/i/33010260342.html?spm=a2g0x.12057483.1000001.8.46d22209Nh0jPF), because it's an affordable powerful 32-Bit board with the option to use any stepper motor driver you like.
 Since it's 32-Bit, all operations run much faster than on a 8-Bit board. Especially on the stepper motor movements you'll spot the difference.
 
+**Please notice: In order to program the firmware onto this device, you'll need an STLink USB stick, which gets connected to the ISCP interface of the board!**
+
 This image shows you the SKR mini V1.1 board layout with the connectors you need to wire it up to the SMuFF.
 ![Wiring](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Wiring_SKR.png)
 
