@@ -11,19 +11,28 @@ This image shows you the SKR mini V1.1 board layout with the connectors you need
 ![Wiring](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Wiring_SKR.png)
 
 The Stepper motors connect to the X- Y- and E- sockets accordingly, whereas X is the stepper motor of the **Selector**, Y is the stepper motor of the **Revolver** and E is the stepper motor of the **Feeder**.
-In contrast to the Wanhao i3 mini, we're not utilizing the Z stepper motor, because the STEP and DIR pin may be used for a 2nd serial port (Serial 3).
-This board can take any stepper motor driver, so feel free to pick one of your favorite drivers. Since the firmware isn't doing any fancy stuff with those drivers, it is sufficient if they run in the A4988 mode.
-Before you connect your motors, make sure you have set up the Vref correctly by using the according Potentiometers on the stepper driver and you have set the jumpers on the board to 16 micro steps.
+In contrast to the Wanhao i3 mini, we're **not** utilizing the Z stepper motor, because the STEP and DIR pins of this socket may be used for an additional serial port (**Serial 3**).
+
+This board is able to take any stepper motor driver, so feel free to pick one of your favorite drivers. Since the firmware isn't doing any fancy stuff with those drivers, it is sufficient to run them in A4988 mode (controlled through the STEP/DIR signal pins).
+
+Before you connect your motors, make sure you have set up the **Vref** correctly by using the according potentiometers on the stepper driver and that you have set the stepper mode jumpers to **16 microsteps**.
 
 The endstops for the Selector, the Revolver and the Feeder go to the endstop sockets X-, Y- and Z-.
 
 The Fan socket can be used to connect a PWM driven Fan to cool the drivers while operating but it's optional as long as you don't use some high power drivers which are producing a lot of heat.
 
-The Serial1 socket is used to establish a serial connection with your 3D printer (usually this socket is equipped with the touch screen display). 
-**Never attach those signal to a RS-232 / V.24 connector directly. These connectors have a signal level of +-12V and will damage the board immediately.**
+The **Serial1** socket is used to establish a serial connection with your 3D printer (usually this socket is equipped with the touch screen display). 
+**Please notice: Never attach this socket directly to a RS-232 / V.24 connector, which is common for most PCs. Such connectors use a signal level of +12V/-12V and will damage your board immediately.**
 
-The communication between your 3D printer / PC and the SMuFF runs either over USB (Serial 1) or Serial 2. Baudrates can be easily configured in the configuration file. Usually no 3D printer I know of provides a USB Host connector, so the Serial 1 connection is more or less only useful to connect your PC for testing purposes.
-On this board you can't use the USB serial and Serial 1 concurrently. You have to pick either the one or the other.
+The communication between your 3D printer (or PC for testing purposes) and the SMuFF runs either over **Serial 1** or **Serial 3**. Please note that on the SKR you **can't utilize USB** for this task.
+In case of the 3D Printer you don't need any sort of converter, since 3D Printer controllers usually have a compatible TTL serial port for communication with peripheral devices. In most cases you'll need a cross-over connection between the TX and RX signals of the 3D Printer and the SMuFF.
+
+In order to communicate with your PC (say for testing), you'll need a separate [USB to TTL Serial interface](https://www.seeedstudio.com/USB-2-Serial-Converter-p-1482.html) connected between your PC and the SMuFF (either Serial 1 or Serial 3).
+This connection also needs a cross-over wiring, which means: The TX signal of the USB to TTL interface goes to RX on the SKR and the RX signal goes to TX of the SKR. You also have to wire the GND signal from the USB to TTL interface to the SKR.
+
+Baudrates can be easily configured within the Settings menu of the SMuFF. 
+Since this board has two serial ports available, it's possible to connect both, your 3D printer as well as your PC to it, if you need to.
+
 
 ## Display and Encoder
 The SKR mini V1.1 board is equipped with the standard (Marlin) EXP1/EXP2 connectors, which usually are being used to connect a Display/Rotary encoder unit for input/output.  
