@@ -41,7 +41,8 @@ To connect the display simply connect a 5x2 cable between EXP1 and the connector
 ## Servo connectors
 If you intend utilizing a servo as the filament wiper as [shown here](https://youtu.be/AAzoDCfyl60), you have to wire the servo as follows:
  - take the supply voltage and GND from a separate [buck converter (step down converter)](https://www.aliexpress.com/item/32753363425.html?spm=a2g0x.12010612.8148356.46.47582dddRrX7qd) which you'll feed from the main +12/24V power input of the board, to power the servo (Red/Brown wire on the servo). Set up the buck converter to a output voltage that satisfies your servo (usually in the range from +5V to +8V) but make sure, you're not overpowering it. Set up the voltage **before** you connect your servo to it. 
- - on the plug named Servo 1/Servo 2 in the picture above, connect the leftmost pin as the signal (PWM) pin (Orange wire on the servo).
+ - on the connector named **Servo 1** in the picture above, connect the leftmost pin as the signal (PWM) pin (Orange wire on the servo).
+ - the **Servo 2** connector is being used for driving the servo of the [SMuFF Servo Variant](https://www.thingiverse.com/thing:3961216). Same procedure here: Use an external buck converter to power the Servo. If you use both servos, you'll only need one buck converter but make sure it's able to deliver enough current for both servos (something in the ballpark of 3A should be enough, depending on the servos you use). 
 
 To test the connection, simply send a G12 command to the SMuFF controller.
 
