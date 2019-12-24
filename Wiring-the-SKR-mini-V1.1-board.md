@@ -30,8 +30,8 @@ The SKR mini V1.1 board is equipped with the standard (Marlin) EXP1/EXP2 connect
 Unfortunately, the SPI bus on this connector goes to **SPI3** on the STM32, which makes it unusable for the U8G2 library unless the library itself gets modified to support SPI3 directly. 
 
 So, instead of messing around with libraries, I've decided to replace the display unit with an customized OLED TWI/I2C interface.
-Details about this board you'll find [here](https://github.com/technik-gegg/SMuFF-1.1/wiki/Making-the-customized-display-board).
-To connect the display simply connect a 5x2 cable between EXP1 and the connector on the display board. If you want to able to reset the controller from the display board, you have to wire up a single cable from the micro switch to the Reset pin on EXP2 as well.
+[Details about this board you'll find here](https://github.com/technik-gegg/SMuFF-1.1/wiki/Making-the-customized-display-board).
+To connect the display simply connect a 5x2 cable between EXP1 and the connector on the display board. If you want to be able resetting the controller from the display board, you have to wire up a single cable wire from the micro switch to the *RESET* pin on EXP2 as well.
 ### Default pinout of EXP1/EXP2
 ![Connectors SPI](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Connectors%20for%20SPI-Display.png)
 ### Pinout used for TWI Display
