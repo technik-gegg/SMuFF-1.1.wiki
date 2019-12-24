@@ -44,7 +44,9 @@ If you intend utilizing a servo as the filament wiper as [shown here](https://yo
  - on the connector named **Servo 1** in the picture above, connect the leftmost pin as the signal (PWM) pin (Orange wire on the servo).
  - the **Servo 2** connector is being used for driving the servo of the [SMuFF Servo Variant](https://www.thingiverse.com/thing:3961216). Same procedure here: Use an external buck converter to power the Servo. If you use both servos, you'll only need one buck converter but make sure it's able to deliver enough current for both servos (something in the ballpark of 3A should be enough, depending on the servos you use). 
 
-To test the connection, simply send a G12 command to the SMuFF controller.
+To test the **Servo 1** connection, simply send a G12 command to the SMuFF controller over the serial interface.
+
+To test the **Servo 2** connection, you have to set up the SMuFF for servo mode within the *Settings* -> *Steppers* -> *Revolver* menu by changing the **Use Servo** option to **true**.
 
 ## Housing
 You, of course, may want to have an enclosure for the new controller. Have a look at [this thing](https://www.thingiverse.com/thing:3877555) on Thingyverse. There you'll find all the pieces needed.
