@@ -9,6 +9,8 @@ Have a look at these chapters:
 
 * [Wiring the SKR mini V1.1 board](https://github.com/technik-gegg/SMuFF-1.1/wiki/Wiring-the-SKR-mini-V1.1-board) (**NEW for 1.5x**)
 
+* [Making the customized display board for the SKR mini V1.1](https://github.com/technik-gegg/SMuFF-1.1/wiki/Making-the-customized-display-board)
+
 * [Configuration file](https://github.com/technik-gegg/SMuFF-1.1/wiki/Configuration-file-(SMuFF.cfg))
 
 * [Interfacing the Duet3D boards](https://github.com/technik-gegg/SMuFF-1.1/wiki/Interfacing-the-Duet3D-boards-(WiFi,-Ethernet,-Maestro))
