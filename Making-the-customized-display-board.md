@@ -26,3 +26,39 @@ In the [schematics](https://github.com/technik-gegg/SMuFF-1.1/blob/master/Schema
 Since there are not much parts on this PCB, it's not very complicated. Just be careful not to exchange or short +5V and GND. Measure twice before you connect the display to the controller.
 
 
+## Step by Step guide
+Here's a guide on how to build the display PCB:
+
+### Step 1 - Solder the connector to the PCB
+![Step1](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_1.jpg)
+![Step1a](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_1a.jpg)
+
+### Step 2 - Solder the buzzer to the PCB
+![Step2](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_2.jpg)
+![Step2a](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_2a.jpg)
+
+### Step 3 - Wire up the buzzer
+![Step3](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_3.jpg)
+
+### Step 4 - Solder the OLED to the PCB
+![Step4](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_4.jpg)
+![Step4a](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_4a.jpg)
+
+### Step 5 - Solder the other components to the PCB
+![Step5](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_5.jpg)
+![Step5a](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_5a.jpg)
+
+### Step 6 - Wire the encoder to GND
+![Step6](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_6.jpg)
+
+### Step 7 - Wire up all the remaining connections
+![Step7](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_7.jpg)
+
+### Step 8 - Check every single connection before powering up
+![Step8](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_8.jpg)
+
+### Step 9 - Connect the display board to your SKR mini
+![Step9](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_9.jpg)
+
+### Step 10 - Navigate to the menu by turning the encoder
+![Step10](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/SKR%20Display/Step_10.jpg)
