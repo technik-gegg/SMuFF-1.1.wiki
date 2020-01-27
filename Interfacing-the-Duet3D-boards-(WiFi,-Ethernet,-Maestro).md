@@ -31,6 +31,8 @@ Also, for each GCode that modifies a setting for the extruder (**E**), add the s
 
 **Please note:** The parameter **P3** in **M584** will hide the (fake) axis from the Duet3D and the UI. This is by intention. 
 ~~~
+M575 P1 B57600				    ; Set Baudrate for PanelDue/SMuFF-Ifc
+...
 M584 X0 Y1 Z4:2 E3 U3 P3                    ; Apply custom drive mapping 
 M350 X128 Y128 Z16:16 E128 U128 I0          ; Configure microstepping 
 M92 X640 Y640 Z266.66:266.66 E3247 U3247    ; Set steps per mm 
@@ -41,6 +43,7 @@ M906 X1200 Y1400 Z1400:1400 E1200 U1200 I50 ; Set motor currents (mA) and motor 
 ~~~
 
 Just in case you're wondering: Adding a fake axis is (yet) the only way to make an extruder "**extrude until endstop is hit**". Hence you have to assign the same stepper motor number.
+Also, the baud rate setting of P1 (M575) has to match the settings in the SMuFF-Ifc firmware.
 
 Secondly, add the endstop configuration for the fake axis:
 ~~~
@@ -69,7 +72,7 @@ M563 P4 D0 H1 S"SMuFF-4"                    ; Define tool 4
 G10 P4 X0 Y0 Z0.0                           ; Set tool 0 axis offsets 
 G10 P4 R0 S0                                ; Set initial tool 0 active and standby temperatures to 0C
 ~~~
-In the example above the tools are named "SMuFF-x" but you can name them whatever you like.
+In the example above, tools are named "SMuFF-x" but you can name them whatever you like.
 
 
 ## Duet3D macros
