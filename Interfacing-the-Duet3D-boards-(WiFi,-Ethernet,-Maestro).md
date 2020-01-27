@@ -14,7 +14,7 @@ Therefore we'd need an simple I2C to UART converter, which is available on the m
 That's because the microcontroller is easier to modify in case one needs some special features and mostly cheaper than a proprietary converter PCB solution.
 
 ### Update
-**In the world of interfaces, microcontrollers as well as the mind of developers things can change quickly. Hence, the interface has now got it's own Git repository for quite some reasons.
+**In the world of interfaces, microcontrollers as well as the mind of developers can change quickly. Hence, the interface has now got it's own Git repository for quite some reasons.
 Please head over to [the SMuFF-Ifc repositiory](https://github.com/technik-gegg/SMuFF-Ifc) for further details.**
 
 
