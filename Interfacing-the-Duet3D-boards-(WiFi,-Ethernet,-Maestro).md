@@ -82,4 +82,4 @@ For a better understanding which script does what, I've added this graph of the 
 
 ![Scripts workflow](https://github.com/technik-gegg/SMuFF-1.1/blob/master/images/Scripts%20Workflow.png)
 
-Please don't forget to put in the right extraction distances in toolload.g / toolunload.g in order to meet your machine configuration (length of bowden-tube etc.). 
+Please don't forget setting up the right extraction distances in toolload.g / toolunload.g in order to meet your machine configuration (length of bowden-tube etc.). 
